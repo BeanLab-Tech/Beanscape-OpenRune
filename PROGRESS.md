@@ -71,7 +71,7 @@ the module table at the bottom before reading a 0 as "nothing exists".
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/King_Black_Dragon.png/48px-King_Black_Dragon.png?d25f0" height="20" alt=""> [King Black Dragon](content/bosses/kbd) | 143 loc | [wiki](https://oldschool.runescape.wiki/w/King_Black_Dragon) |
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Kraken.png/48px-Kraken.png?a4955" height="20" alt=""> [Kraken](content/bosses/kraken) | 712 loc | [wiki](https://oldschool.runescape.wiki/w/Kraken) |
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Kree%27arra.png/48px-Kree%27arra.png?ba75c" height="20" alt=""> [Kree'arra](content/bosses/kreearra) | 229 loc | [wiki](https://oldschool.runescape.wiki/w/Kree'arra) |
-| 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Eclipse_Moon.png/48px-Eclipse_Moon.png?c3e72" height="20" alt=""> [Moons of Peril](content/bosses/moons-of-peril) | 5,345 loc | [wiki](https://oldschool.runescape.wiki/w/Moons_of_Peril) |
+| 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Neypotzli.png/48px-Neypotzli.png?36269" height="20" alt=""> [Moons of Peril](content/bosses/moons-of-peril) | 5,345 loc | [wiki](https://oldschool.runescape.wiki/w/Moons_of_Peril) |
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Phantom_Muspah_%28ranged%29.png/48px-Phantom_Muspah_%28ranged%29.png?9cf6a" height="20" alt=""> [Phantom Muspah](content/bosses/muspah) | 1,295 loc | [wiki](https://oldschool.runescape.wiki/w/Phantom_Muspah) |
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Revenant_maledictus.png/48px-Revenant_maledictus.png?73c48" height="20" alt=""> Revenant maledictus | no module, code in content/areas/wilderness | [wiki](https://oldschool.runescape.wiki/w/Revenant_maledictus) |
 | 🟢 | <img src="https://oldschool.runescape.wiki/images/thumb/Scurrius.png/48px-Scurrius.png?e66a5" height="20" alt=""> [Scurrius](content/bosses/scurrius) | 652 loc | [wiki](https://oldschool.runescape.wiki/w/Scurrius) |
@@ -127,7 +127,7 @@ Pulled from wiki section headings. A lot of this has no cache symbol to match ag
 here so it at least shows up. Nothing is ticked until someone claims it.
 
 <details>
-<summary>🔴 <b>Agility</b> — 30 sub-features</summary>
+<summary>🔴 <b>Agility</b> — 31 sub-features</summary>
 
 - [ ] Run energy
 - [ ] Agility training areas
@@ -142,6 +142,7 @@ here so it at least shows up. Nothing is ticked until someone claims it.
 - [ ] Wilderness Agility Course
 - [ ] Colossal Wyrm Agility Course
 - [ ] Werewolf Agility Course
+- [ ] Prison of Ræun
 - [ ] Prifddinas Agility Course
 - [ ] Rooftop Agility courses
 - [ ] Other courses
@@ -275,6 +276,13 @@ Found the same way `settings.gradle.kts` finds them: any dir with a `build.gradl
 | `areas/wilderness` | 22 | 1,589 | 0 | 0 | 2026-11-11 |
 | `areas/wilderness/pack` | 1 | 6 | 0 | 0 | 2026-10-17 |
 | `areas/zeah` | 4 | 246 | 0 | 0 | 2026-11-11 |
+| `beanlab/beanlab-admin-api` | 16 | 1,941 | 5 | 0 | 2026-11-26 |
+| `beanlab/beanlab-admin-tools` | 1 | 127 | 1 | 0 | 2026-11-26 |
+| `beanlab/beanlab-core` | 3 | 245 | 1 | 0 | 2026-11-26 |
+| `beanlab/beanlab-ge` | 2 | 855 | 1 | 0 | 2026-11-25 |
+| `beanlab/beanlab-hub` | 6 | 881 | 2 | 0 | 2026-11-26 |
+| `beanlab/beanlab-hub/pack` | 4 | 523 | 2 | 0 | 2026-11-26 |
+| `beanlab/beanlab-items/pack` | 1 | 7 | 0 | 0 | 2026-11-26 |
 | `bosses/amoxliatl` | 2 | 387 | 0 | 0 | 2026-10-01 |
 | `bosses/araxxor` | 10 | 1,813 | 0 | 0 | 2026-11-15 |
 | `bosses/araxxor/pack` | 0 | 0 | 0 | 0 | 2026-11-15 |
